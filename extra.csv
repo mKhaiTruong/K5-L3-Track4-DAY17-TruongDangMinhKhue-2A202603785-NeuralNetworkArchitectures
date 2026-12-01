@@ -1,0 +1,10 @@
+model,config,family,seed,permute,n_train,epochs,params,val_acc,val_shift4,test_acc,shift2_acc,shift4_acc,train_s,p50_ms,p95_ms,device,torch
+cnn_attn,default,CNN+attention,0,0,55000,2,15306,0.9766,0.8822,0.9802,0.9683,0.8966,29.0,0.91,1.087,cpu,2.11.0+cu130
+vit,default,Transformer,0,0,55000,2,19594,0.933,0.5568,0.9331,0.8478,0.5695,25.4,1.584,2.058,cpu,2.11.0+cu130
+rnn,default,recurrence,0,0,55000,2,13066,0.921,0.5194,0.9265,0.8041,0.5157,9.2,0.462,0.642,cpu,2.11.0+cu130
+gru,default,recurrence,0,0,55000,2,22762,0.9714,0.5264,0.9773,0.8846,0.5147,21.3,1.267,1.451,cpu,2.11.0+cu130
+mamba,default,state-space,0,0,55000,2,18474,0.9626,0.3996,0.9684,0.8689,0.4139,149.9,7.496,8.158,cpu,2.11.0+cu130
+row_tf,default,Transformer,0,0,55000,2,19306,0.9594,0.3188,0.9667,0.7746,0.3175,15.4,0.976,1.158,cpu,2.11.0+cu130
+cnn_attn,default-aug2,CNN+attention,0,0,55000,2,15306,0.9754,0.951,0.9795,0.9764,0.959,24.7,0.949,1.133,cpu,2.11.0+cu130
+vit,default-aug2,Transformer,0,0,55000,2,19594,0.8968,0.6892,0.9076,0.8706,0.7022,24.5,1.516,1.836,cpu,2.11.0+cu130
+mamba,default-aug2,state-space,0,0,55000,2,18474,0.9662,0.8364,0.9737,0.9679,0.8432,155.1,7.399,8.344,cpu,2.11.0+cu130
